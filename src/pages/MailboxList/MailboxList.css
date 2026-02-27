@@ -1,0 +1,6 @@
+.mboxs {
+  display: flex;
+  flex-wrap: wrap;   /* allow items to wrap to the next line */
+  gap: 20px;
+  justify-content: flex-start; /* or center if you prefer */
+}
